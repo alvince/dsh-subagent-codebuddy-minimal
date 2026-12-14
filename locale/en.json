@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CodeBuddy subagent",
+    "description": "Delegate one task to CodeBuddy using its native authentication and settings.",
+    "detail": "docs/DETAIL.md"
+  }
+}

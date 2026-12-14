@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "CodeBuddy 子智能体",
+    "description": "使用 CodeBuddy 原生认证和设置委派单个任务。",
+    "detail": "docs/DETAIL.md"
+  }
+}

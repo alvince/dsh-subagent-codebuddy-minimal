@@ -1,0 +1,51 @@
+{
+  "name": "dsh-subagent-codebuddy-minimal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One-shot CodeBuddy subagent provider over the CodeBuddy Code ACP (Agent Client Protocol) mode.",
+  "license": "MIT",
+  "author": "alvince",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alvince/dsh-subagent-codebuddy-minimal.git"
+  },
+  "homepage": "https://github.com/alvince/dsh-subagent-codebuddy-minimal#readme",
+  "bugs": {
+    "url": "https://github.com/alvince/dsh-subagent-codebuddy-minimal/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "subagent",
+    "codebuddy",
+    "acp"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": "^0.2.3-alpha.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "./icon.svg"
+}
